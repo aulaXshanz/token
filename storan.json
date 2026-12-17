@@ -100,7 +100,10 @@
     "inputUsername": "@Dewiimup90",
     "role": "EXECUTOR",
     "tanggal": "2026-12-17T12:10:58.507Z",
-    "status": "pending"
+    "status": "rejected",
+    "rejectedBy": "2063499428",
+    "rejectedByName": "⌥𝙉𝙤͢𝙩𝙨𝙙𝙚𝙫",
+    "rejectedAt": "2026-12-17T12:11:26.002Z"
   },
   {
     "id": "1797509473807",
