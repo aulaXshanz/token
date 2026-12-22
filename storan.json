@@ -192,6 +192,10 @@
     "inputUsername": "@pannstore15",
     "role": "RESELLER",
     "tanggal": "2026-12-22T06:30:22.288Z",
-    "status": "pending"
+    "status": "accepted",
+    "acceptedBy": "8728777785",
+    "acceptedByName": "( BURIT HIRANG )",
+    "acceptedAt": "2026-12-22T06:31:27.194Z",
+    "inviteLink": "https://t.me/+y4Xx0cCe0084YzE9"
   }
 ]
